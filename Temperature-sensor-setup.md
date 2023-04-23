@@ -1,0 +1,2 @@
+![TemperatureSensorConnections](https://user-images.githubusercontent.com/131353428/233868934-19e08f12-78a0-448f-b6fc-5d0bb24c8792.jpg)
+The resistor is supposed to be 4.7 kΩ, I chose using 2 10 kΩ resistors in parallel to get 5 kΩ, since we don't have a 4.7 one.
